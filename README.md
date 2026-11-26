@@ -10,5 +10,8 @@
 - [OpenGym](https://github.com/sergiojuniorce/opengym)
 - [Yogganstick](https://github.com/SergioJuniorCE/yogganstick): An Android sticker maker that turns photos, GIFs, videos, and X links into WhatsApp sticker packs
 
+#### Minecraft
+- **SophisticatedStorageNH** is an unofficial Minecraft 1.7.10 backport inspired by Sophisticated Storage for GregTech: New Horizons.
+
 #### Raycast extensions
 - [Number to Stacks](https://github.com/SergioJuniorCE/number-to-stacks-raycast-extension): Convert Minecraft item counts into stacks and back without leaving Raycast
